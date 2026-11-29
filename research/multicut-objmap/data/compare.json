@@ -1,0 +1,971 @@
+[
+ {
+  "id": "sn1",
+  "ds": "ScanNet",
+  "cap": "In (A) and (C), GPT-6 Astra and Boxer miss objects in cluttered regions. In (B), the baselines split or mix chair identities, while our method keeps them consistent. Note that the ground truth labels two adjacent tables as a single instance.",
+  "tasks": {
+   "inst3d": {
+    "methods": [
+     "astra",
+     "segvggt",
+     "panst3r",
+     "mc",
+     "mv3dis",
+     "fire3d"
+    ],
+    "base": [
+     "astra",
+     "mc"
+    ],
+    "w": 640,
+    "h": 536,
+    "reg": {
+     "A": [
+      0.4172,
+      0.2817,
+      0.6188,
+      0.431
+     ],
+     "B": [
+      0.4531,
+      0.0019,
+      0.7297,
+      0.2388
+     ]
+    }
+   },
+   "box3d": {
+    "methods": [
+     "astra",
+     "panst3r",
+     "mc",
+     "mv3dis",
+     "fire3d",
+     "boxer",
+     "mapdet3d",
+     "vggtdet"
+    ],
+    "base": [
+     "boxer",
+     "mapdet3d"
+    ],
+    "w": 640,
+    "h": 536,
+    "reg": {
+     "C": [
+      0.45,
+      0.2537,
+      0.6531,
+      0.4216
+     ]
+    }
+   }
+  },
+  "rgb": [
+   [
+    "rgb_0.jpg",
+    1.3333
+   ],
+   [
+    "rgb_1.jpg",
+    1.3375
+   ],
+   [
+    "rgb_2.jpg",
+    1.3375
+   ],
+   [
+    "rgb_3.jpg",
+    1.3375
+   ],
+   [
+    "rgb_4.jpg",
+    1.3375
+   ]
+  ]
+ },
+ {
+  "id": "sn2",
+  "ds": "ScanNet",
+  "cap": "In (A), MaskClustering splits the whiteboard into two objects, although the bottom-left fragment is only a reconstruction artifact. In (B), GPT-6 Astra misses the desk and Boxer misses the keyboard.",
+  "tasks": {
+   "inst3d": {
+    "methods": [
+     "astra",
+     "segvggt",
+     "panst3r",
+     "mc",
+     "mv3dis",
+     "fire3d"
+    ],
+    "base": [
+     "mc",
+     "astra"
+    ],
+    "w": 640,
+    "h": 487,
+    "reg": {
+     "A": [
+      0.2375,
+      0.2012,
+      0.4656,
+      0.3532
+     ],
+     "B": [
+      0.6641,
+      0.154,
+      0.9062,
+      0.5544
+     ]
+    }
+   },
+   "box3d": {
+    "methods": [
+     "astra",
+     "panst3r",
+     "mc",
+     "mv3dis",
+     "fire3d",
+     "boxer",
+     "mapdet3d",
+     "vggtdet"
+    ],
+    "base": [
+     "boxer",
+     "mapdet3d"
+    ],
+    "w": 640,
+    "h": 487,
+    "reg": {
+     "B": [
+      0.6641,
+      0.154,
+      0.9062,
+      0.5544
+     ]
+    }
+   }
+  },
+  "rgb": [
+   [
+    "rgb_0.jpg",
+    1.3333
+   ],
+   [
+    "rgb_1.jpg",
+    1.3375
+   ],
+   [
+    "rgb_2.jpg",
+    1.3375
+   ],
+   [
+    "rgb_3.jpg",
+    1.3375
+   ],
+   [
+    "rgb_4.jpg",
+    1.3375
+   ]
+  ]
+ },
+ {
+  "id": "sn3",
+  "ds": "ScanNet",
+  "cap": "In (A), MV3DIS and Fire3D over-merge different photos on the wall, while SegVGGT, MaskClustering and Boxer miss most of them. Our method recovers half of them with correct identities, and GPT-6 Astra recovers the most. In (B), the two pillows on the armchair are missing from the ground truth, yet our method, MaskClustering and GPT-6 Astra recover them; SegVGGT, MV3DIS and Boxer merge them.",
+  "tasks": {
+   "inst3d": {
+    "methods": [
+     "astra",
+     "segvggt",
+     "panst3r",
+     "mc",
+     "mv3dis",
+     "fire3d"
+    ],
+    "base": [
+     "mv3dis",
+     "mc"
+    ],
+    "w": 640,
+    "h": 508,
+    "reg": {
+     "A": [
+      0.7,
+      0.1673,
+      0.9031,
+      0.378
+     ],
+     "B": [
+      0.675,
+      0.4567,
+      0.9141,
+      0.7874
+     ]
+    }
+   },
+   "box3d": {
+    "methods": [
+     "astra",
+     "panst3r",
+     "mc",
+     "mv3dis",
+     "fire3d",
+     "boxer",
+     "mapdet3d",
+     "vggtdet"
+    ],
+    "base": [
+     "boxer",
+     "astra"
+    ],
+    "w": 640,
+    "h": 508,
+    "reg": {
+     "A": [
+      0.7,
+      0.1673,
+      0.9031,
+      0.378
+     ],
+     "B": [
+      0.675,
+      0.4567,
+      0.9141,
+      0.7874
+     ]
+    }
+   }
+  },
+  "rgb": [
+   [
+    "rgb_0.jpg",
+    1.3333
+   ],
+   [
+    "rgb_1.jpg",
+    1.3333
+   ]
+  ]
+ },
+ {
+  "id": "pp2",
+  "ds": "ScanNet++",
+  "cap": "In (A) and (B), MaskClustering over-splits the bookshelf and the chair. In (C), GPT-6 Astra splits the chair.",
+  "tasks": {
+   "inst3d": {
+    "methods": [
+     "astra",
+     "segvggt",
+     "panst3r",
+     "mc",
+     "mv3dis",
+     "fire3d"
+    ],
+    "base": [
+     "mc",
+     "astra"
+    ],
+    "w": 640,
+    "h": 581,
+    "reg": {
+     "A": [
+      0.1328,
+      0.0654,
+      0.3125,
+      0.3924
+     ],
+     "B": [
+      0.5813,
+      0.1687,
+      0.6937,
+      0.284
+     ],
+     "C": [
+      0.6906,
+      0.3236,
+      0.8938,
+      0.5439
+     ]
+    }
+   },
+   "box3d": {
+    "methods": [
+     "astra",
+     "panst3r",
+     "mc",
+     "mv3dis",
+     "fire3d",
+     "boxer",
+     "mapdet3d",
+     "vggtdet"
+    ],
+    "base": [
+     "boxer",
+     "fire3d"
+    ],
+    "w": 640,
+    "h": 581,
+    "reg": {}
+   }
+  },
+  "rgb": [
+   [
+    "rgb_0.jpg",
+    1.3333
+   ],
+   [
+    "rgb_1.jpg",
+    1.3333
+   ],
+   [
+    "rgb_2.jpg",
+    1.3333
+   ],
+   [
+    "rgb_3.jpg",
+    1.3333
+   ],
+   [
+    "rgb_4.jpg",
+    1.3333
+   ]
+  ]
+ },
+ {
+  "id": "pp1",
+  "ds": "ScanNet++",
+  "cap": "In (A), MV3DIS over-merges the two neighboring tables.",
+  "tasks": {
+   "inst3d": {
+    "methods": [
+     "astra",
+     "segvggt",
+     "panst3r",
+     "mc",
+     "mv3dis",
+     "fire3d"
+    ],
+    "base": [
+     "mv3dis",
+     "astra"
+    ],
+    "w": 640,
+    "h": 699,
+    "reg": {
+     "A": [
+      0.5391,
+      0.3691,
+      0.7734,
+      0.6438
+     ]
+    }
+   },
+   "box3d": {
+    "methods": [
+     "astra",
+     "panst3r",
+     "mc",
+     "mv3dis",
+     "fire3d",
+     "boxer",
+     "mapdet3d",
+     "vggtdet"
+    ],
+    "base": [
+     "boxer",
+     "vggtdet"
+    ],
+    "w": 640,
+    "h": 699,
+    "reg": {}
+   }
+  },
+  "rgb": [
+   [
+    "rgb_0.jpg",
+    1.3333
+   ],
+   [
+    "rgb_1.jpg",
+    1.3333
+   ],
+   [
+    "rgb_2.jpg",
+    1.3333
+   ],
+   [
+    "rgb_3.jpg",
+    1.3333
+   ],
+   [
+    "rgb_4.jpg",
+    1.3333
+   ]
+  ]
+ },
+ {
+  "id": "pp3",
+  "ds": "ScanNet++",
+  "cap": "A very challenging and ambiguous classroom. GPT-6 Astra and end-to-end models miss many objects or over-merge neighbors. MV3DIS and MaskClustering tend to over-merge tables. Our method also predicts overlapping point clouds for some desks, because of noisy 2D proposals.",
+  "tasks": {
+   "inst3d": {
+    "methods": [
+     "astra",
+     "panst3r",
+     "mc",
+     "mv3dis"
+    ],
+    "base": [
+     "mv3dis",
+     "astra"
+    ],
+    "w": 640,
+    "h": 605,
+    "reg": {
+     "A": [
+      0.2422,
+      0.1405,
+      0.7891,
+      0.3306
+     ],
+     "B": [
+      0.1875,
+      0.6033,
+      0.7812,
+      0.7934
+     ]
+    }
+   },
+   "box3d": {
+    "methods": [
+     "astra",
+     "panst3r",
+     "mc",
+     "mv3dis",
+     "fire3d",
+     "boxer",
+     "mapdet3d",
+     "vggtdet"
+    ],
+    "base": [
+     "boxer",
+     "vggtdet"
+    ],
+    "w": 640,
+    "h": 605,
+    "reg": {}
+   }
+  },
+  "rgb": [
+   [
+    "rgb_0.jpg",
+    1.3333
+   ],
+   [
+    "rgb_1.jpg",
+    1.3333
+   ],
+   [
+    "rgb_2.jpg",
+    1.3333
+   ]
+  ]
+ },
+ {
+  "id": "hs1",
+  "ds": "Hypersim",
+  "cap": "In (A), MaskClustering misses a chair. In (B), GPT-6 Astra splits a chair into two objects.",
+  "tasks": {
+   "inst3d": {
+    "methods": [
+     "astra",
+     "segvggt",
+     "panst3r",
+     "mc",
+     "mv3dis",
+     "fire3d"
+    ],
+    "base": [
+     "mc",
+     "astra"
+    ],
+    "w": 640,
+    "h": 465,
+    "reg": {
+     "A": [
+      0.0156,
+      0.5806,
+      0.375,
+      0.957
+     ],
+     "B": [
+      0.0859,
+      0.2258,
+      0.2578,
+      0.4258
+     ]
+    }
+   },
+   "box3d": {
+    "methods": [
+     "astra",
+     "panst3r",
+     "mc",
+     "mv3dis",
+     "fire3d",
+     "boxer",
+     "mapdet3d",
+     "vggtdet"
+    ],
+    "base": [
+     "boxer",
+     "fire3d"
+    ],
+    "w": 640,
+    "h": 465,
+    "reg": {}
+   }
+  },
+  "rgb": [
+   [
+    "rgb_0.jpg",
+    1.3333
+   ],
+   [
+    "rgb_1.jpg",
+    1.3333
+   ],
+   [
+    "rgb_2.jpg",
+    1.3333
+   ]
+  ]
+ },
+ {
+  "id": "hs2",
+  "ds": "Hypersim",
+  "cap": "In (A), MV3DIS over-merges five pillows into one and GPT-6 Astra misses them. In (B), Boxer splits a single picture into multiple boxes.",
+  "tasks": {
+   "inst3d": {
+    "methods": [
+     "astra",
+     "segvggt",
+     "panst3r",
+     "mc",
+     "mv3dis",
+     "fire3d"
+    ],
+    "base": [
+     "mv3dis",
+     "astra"
+    ],
+    "w": 640,
+    "h": 480,
+    "reg": {
+     "A": [
+      0.1562,
+      0.0833,
+      0.9062,
+      0.3021
+     ]
+    }
+   },
+   "box3d": {
+    "methods": [
+     "astra",
+     "panst3r",
+     "mc",
+     "mv3dis",
+     "fire3d",
+     "boxer",
+     "mapdet3d",
+     "vggtdet"
+    ],
+    "base": [
+     "boxer",
+     "fire3d"
+    ],
+    "w": 640,
+    "h": 480,
+    "reg": {
+     "B": [
+      0.0187,
+      0.0042,
+      0.2578,
+      0.6083
+     ]
+    }
+   }
+  },
+  "rgb": [
+   [
+    "rgb_0.jpg",
+    1.3333
+   ],
+   [
+    "rgb_1.jpg",
+    1.3333
+   ],
+   [
+    "rgb_2.jpg",
+    1.3333
+   ],
+   [
+    "rgb_3.jpg",
+    1.3333
+   ]
+  ]
+ },
+ {
+  "id": "hs3",
+  "ds": "Hypersim",
+  "cap": "The left side of the scene is seen only sparsely and from far away, so its reconstruction is poor and every method suffers. In (A), MV3DIS merges two tables. In (B), MaskClustering misses all objects. Our method finds the four chairs and one table, though their points stay noisy.",
+  "tasks": {
+   "inst3d": {
+    "methods": [
+     "astra",
+     "segvggt",
+     "panst3r",
+     "mc",
+     "mv3dis",
+     "fire3d"
+    ],
+    "base": [
+     "mv3dis",
+     "mc"
+    ],
+    "w": 640,
+    "h": 653,
+    "reg": {
+     "A": [
+      0.6172,
+      0.0,
+      0.9922,
+      0.1256
+     ],
+     "B": [
+      0.0031,
+      0.0031,
+      0.3578,
+      0.193
+     ]
+    }
+   },
+   "box3d": {
+    "methods": [
+     "astra",
+     "panst3r",
+     "mc",
+     "mv3dis",
+     "fire3d",
+     "boxer",
+     "mapdet3d",
+     "vggtdet"
+    ],
+    "base": [
+     "boxer",
+     "fire3d"
+    ],
+    "w": 640,
+    "h": 653,
+    "reg": {}
+   }
+  },
+  "rgb": [
+   [
+    "rgb_0.jpg",
+    1.3333
+   ],
+   [
+    "rgb_1.jpg",
+    1.3333
+   ],
+   [
+    "rgb_2.jpg",
+    1.3333
+   ],
+   [
+    "rgb_3.jpg",
+    1.3333
+   ],
+   [
+    "rgb_4.jpg",
+    1.3333
+   ]
+  ]
+ },
+ {
+  "id": "nat2",
+  "ds": "InfNature",
+  "cap": "In (A), MV3DIS merges two neighboring animals, and GPT-6 Astra gives the top-left animal the same identity as the brown animal in (B). In (B), MaskClustering merges two animals. Our method separates all of them.",
+  "tasks": {
+   "inst3d": {
+    "methods": [
+     "astra",
+     "segvggt",
+     "panst3r",
+     "mc",
+     "mv3dis",
+     "fire3d"
+    ],
+    "base": [
+     "mv3dis",
+     "astra"
+    ],
+    "w": 640,
+    "h": 558,
+    "reg": {
+     "A": [
+      0.2734,
+      0.0717,
+      0.6016,
+      0.4211
+     ],
+     "B": [
+      0.7266,
+      0.3495,
+      0.9844,
+      0.6989
+     ]
+    }
+   },
+   "box3d": {
+    "methods": [
+     "astra",
+     "panst3r",
+     "mc",
+     "mv3dis",
+     "fire3d",
+     "boxer",
+     "mapdet3d",
+     "vggtdet"
+    ],
+    "base": [
+     "mv3dis",
+     "astra"
+    ],
+    "w": 640,
+    "h": 558,
+    "reg": {
+     "A": [
+      0.2734,
+      0.0717,
+      0.6016,
+      0.4211
+     ],
+     "B": [
+      0.7266,
+      0.3495,
+      0.9844,
+      0.6989
+     ]
+    }
+   }
+  },
+  "rgb": [
+   [
+    "rgb_0.jpg",
+    1.3333
+   ],
+   [
+    "rgb_1.jpg",
+    1.3333
+   ],
+   [
+    "rgb_2.jpg",
+    1.3333
+   ],
+   [
+    "rgb_3.jpg",
+    1.3333
+   ],
+   [
+    "rgb_4.jpg",
+    1.3333
+   ]
+  ]
+ },
+ {
+  "id": "nat3",
+  "ds": "InfNature",
+  "cap": "In (A), MV3DIS splits one animal into two, and GPT-6 Astra gives it a wrong identity in some frames, which shows up as a blue strip. In (B), MV3DIS misses the small animal. Boxer, trained indoors, detects only a few of the animals.",
+  "tasks": {
+   "inst3d": {
+    "methods": [
+     "astra",
+     "segvggt",
+     "panst3r",
+     "mc",
+     "mv3dis",
+     "fire3d"
+    ],
+    "base": [
+     "mv3dis",
+     "astra"
+    ],
+    "w": 640,
+    "h": 454,
+    "reg": {
+     "A": [
+      0.6406,
+      0.0771,
+      0.9531,
+      0.4956
+     ],
+     "B": [
+      0.1875,
+      0.3304,
+      0.3125,
+      0.5396
+     ]
+    }
+   },
+   "box3d": {
+    "methods": [
+     "astra",
+     "panst3r",
+     "mc",
+     "mv3dis",
+     "fire3d",
+     "boxer",
+     "mapdet3d",
+     "vggtdet"
+    ],
+    "base": [
+     "boxer",
+     "mv3dis"
+    ],
+    "w": 640,
+    "h": 454,
+    "reg": {
+     "A": [
+      0.6406,
+      0.0771,
+      0.9531,
+      0.4956
+     ],
+     "B": [
+      0.1875,
+      0.3304,
+      0.3125,
+      0.5396
+     ]
+    }
+   }
+  },
+  "rgb": [
+   [
+    "rgb_0.jpg",
+    1.3333
+   ],
+   [
+    "rgb_1.jpg",
+    1.3333
+   ],
+   [
+    "rgb_2.jpg",
+    1.3333
+   ],
+   [
+    "rgb_3.jpg",
+    1.3333
+   ],
+   [
+    "rgb_4.jpg",
+    1.3333
+   ]
+  ]
+ },
+ {
+  "id": "nat1",
+  "ds": "InfNature",
+  "cap": "In (A) and (B), MV3DIS and MaskClustering merge two or three nearby animals into one, while GPT-6 Astra splits single animals into several pieces. Our method separates the cluttered animals much better. A few geometry floaters remain.",
+  "tasks": {
+   "inst3d": {
+    "methods": [
+     "astra",
+     "segvggt",
+     "panst3r",
+     "mc",
+     "mv3dis",
+     "fire3d"
+    ],
+    "base": [
+     "mv3dis",
+     "mc"
+    ],
+    "w": 640,
+    "h": 601,
+    "reg": {
+     "A": [
+      0.7625,
+      0.4908,
+      0.9766,
+      0.7072
+     ],
+     "B": [
+      0.3906,
+      0.7987,
+      0.8047,
+      0.9784
+     ]
+    }
+   },
+   "box3d": {
+    "methods": [
+     "astra",
+     "panst3r",
+     "mc",
+     "mv3dis",
+     "fire3d",
+     "boxer",
+     "mapdet3d",
+     "vggtdet"
+    ],
+    "base": [
+     "mv3dis",
+     "mc"
+    ],
+    "w": 640,
+    "h": 601,
+    "reg": {
+     "A": [
+      0.7625,
+      0.4908,
+      0.9766,
+      0.7072
+     ],
+     "B": [
+      0.3906,
+      0.7987,
+      0.8047,
+      0.9784
+     ]
+    }
+   }
+  },
+  "rgb": [
+   [
+    "rgb_0.jpg",
+    1.3333
+   ],
+   [
+    "rgb_1.jpg",
+    1.3333
+   ],
+   [
+    "rgb_2.jpg",
+    1.3333
+   ],
+   [
+    "rgb_3.jpg",
+    1.3333
+   ],
+   [
+    "rgb_4.jpg",
+    1.3333
+   ]
+  ]
+ }
+]
