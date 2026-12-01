@@ -555,6 +555,7 @@ const SCENES = [   // nf = photos in the strip (9, or all of them when a scene h
   { id: 'Cattle', title: 'Cattle herd', input: '34 photos', nf: 9 },
   { id: 'Hangyodon', title: 'Hangyodon', input: '88 photos', nf: 9 },
   { id: 'MusicStudio', title: 'Music studio', input: '17 photos', nf: 9 },
+  { id: 'GraspNet', title: 'GraspNet-1Billion', input: '64 photos', nf: 9 },
 ];
 // surroundings per scene: keep = top fraction by confidence, margin = how far beyond the boxes (x their hull size).
 // Tune live with #tune at the end of the address.
@@ -566,6 +567,7 @@ const CTX = {
   ChineseGarden: { keep: 1.00, margin: 0.05 },
   Cattle: { keep: 1.00, margin: 0.45 },
   Hangyodon: { keep: 1.00, margin: 0.15 },
+  GraspNet: { keep: 1.00, margin: 0.15 },
 };
 const VIEW = { Dumplings: 1.45 };   // start farther out than the exported view (x distance)
 const LOOK = { ctxSize: 1.4, ctxAlpha: 0.35, boxWidth: 3.2 };   // px, 0..1, px
