@@ -147,7 +147,7 @@ full-width: true
   <div class="right-column">
     <h2><strong>MV-dVRK: A Multi-Viewpoint Benchmark for Spatial Surgical Perception</strong></h2>
     <p>Guido Caccianiga, Sergey Prokudin, <span class="yutongasauthor">Yutong Chen</span>, Bernard Javot, Rachael L'Orsa, Omer Burak Aladag, Yarden Sharon, Jens Rolinger, Ivan Capobianco, Anton Deguet, Siyu Tang, and Katherine J. Kuchenbecker.</p>
-    <p>Arxiv 2026.</p>
+    <p>WACV 2026.</p>
     <p>
       <a href="https://arxiv.org/abs/2609.02717" target="_blank">arXiv</a> 
     </p>
