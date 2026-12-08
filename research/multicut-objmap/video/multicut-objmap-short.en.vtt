@@ -1,0 +1,95 @@
+WEBVTT
+
+00:00:03.175 --> 00:00:05.925
+Given RGB images of a 3D scene,
+
+00:00:05.925 --> 00:00:12.175
+our work recovers object point clouds and 3D
+bounding boxes for the semantic class you ask for.
+
+00:00:12.175 --> 00:00:16.475
+It works across diverse object
+categories, indoors and outdoors,
+
+00:00:16.475 --> 00:00:19.625
+and it is built entirely on open-source models.
+
+00:00:21.550 --> 00:00:25.087
+End-to-end models struggle in unseen environments.
+
+00:00:25.087 --> 00:00:28.562
+Instead, we exploit the problem's combinatorial structure
+
+00:00:28.562 --> 00:00:32.850
+in three stages, with global
+identity association at the core.
+
+00:00:33.975 --> 00:00:36.475
+First, Gemma 4 detects 2D boxes
+
+00:00:36.475 --> 00:00:38.550
+for the text query in each image,
+
+00:00:38.550 --> 00:00:41.588
+and SAM 3 turns them into per-frame masks.
+
+00:00:41.588 --> 00:00:45.250
+These masks do not yet know which ones show the same object.
+
+00:00:46.475 --> 00:00:49.325
+Then we solve global identity association
+
+00:00:49.325 --> 00:00:52.000
+as a minimum cost multicut problem.
+
+00:00:52.975 --> 00:00:54.612
+Our multi-view transformer
+
+00:00:54.612 --> 00:00:57.300
+jointly processes all masks of a category
+
+00:00:57.300 --> 00:00:59.387
+and predicts pairwise affinities:
+
+00:00:59.387 --> 00:01:03.325
+positive for the same object,
+negative for different objects.
+
+00:01:04.400 --> 00:01:06.075
+On the graph of all masks,
+
+00:01:06.075 --> 00:01:08.400
+these affinities become edge costs,
+
+00:01:08.400 --> 00:01:13.600
+and the RAMA solver finds the globally
+coherent partition with the minimum total cost.
+
+00:01:15.025 --> 00:01:20.725
+Finally, each cluster of masks is lifted to
+3D with the estimated cameras and depths.
+
+00:01:21.725 --> 00:01:23.100
+In this harbor example,
+
+00:01:23.100 --> 00:01:26.262
+we first extract 2D masks in each photo.
+
+00:01:26.262 --> 00:01:31.788
+Then we use minimum cost multicut to group
+them into globally consistent identities.
+
+00:01:31.788 --> 00:01:36.075
+Each group becomes a 3D object point cloud and bounding box.
+
+00:01:38.050 --> 00:01:44.325
+On 3D instance segmentation and box estimation,
+we achieve the strongest zero-shot results,
+
+00:01:44.325 --> 00:01:50.650
+even beating a pipeline built on the
+proprietary GPT-6 Astra, at zero API cost.
+
+00:01:51.950 --> 00:01:56.300
+For more details, please refer
+to our project website and paper.

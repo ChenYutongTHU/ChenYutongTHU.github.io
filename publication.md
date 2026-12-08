@@ -93,6 +93,22 @@ full-width: true
 
 <div class="publication">
   <div class="left-column">
+    <img src="https://raw.githubusercontent.com/ChenYutongTHU/ChenYutongTHU.github.io/master/assets/img/multicut-objmap.gif" alt="Multicut 3D object mapping" class="publication-image">
+  </div>
+  <div class="right-column">
+    <h2><strong>Learning Affinities, Optimizing Identities: Minimum Cost Multicut for 3D Object Mapping</strong></h2>
+    <p><span class="yutongasauthor">Yutong Chen</span>, Shaoxuan Yuan, Nikolai Kalischek, Sergey Prokudin, and Siyu Tang.</p>
+    <p>Preprint 2026.</p>
+    <p>
+      <a href="https://chenyutongthu.github.io/research/multicut-objmap/" target="_blank">Project page</a>
+    </p>
+  </div>
+</div>
+
+
+
+<div class="publication">
+  <div class="left-column">
     <img src="https://raw.githubusercontent.com/ChenYutongTHU/ChenYutongTHU.github.io/master/assets/img/ggpt.gif" alt="GGPT" class="publication-image">
   </div>
   <div class="right-column">
