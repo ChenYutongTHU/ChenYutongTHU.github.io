@@ -127,14 +127,16 @@ full-width: true
 
 <div class="publication">
   <div class="left-column">
-    <img src="https://raw.githubusercontent.com/ChenYutongTHU/ChenYutongTHU.github.io/master/assets/img/scaffold3d-teaser.png" alt="scaffold3d" class="publication-image">
+    <img src="https://raw.githubusercontent.com/ChenYutongTHU/ChenYutongTHU.github.io/master/assets/img/scaffold3d.gif" alt="scaffold3d" class="publication-image">
   </div>
   <div class="right-column">
     <h2><strong>Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-view 3D Reconstruction</strong></h2>
     <p>Frano Rajic, <span class="yutongasauthor">Yutong Chen</span>, Haofei Xu, Zador Pataki, Marc Pollefeys, and Siyu Tang.</p>
     <p>NeurIPS 2026.</p>
     <p>
-      <a href="https://chenyutongthu.github.io/" target="_blank">to come</a> 
+      <a href="https://ethz-vlg.github.io/scaffold3d/" target="_blank">Project page</a> | 
+      <a href="https://arxiv.org/abs/2611.41905" target="_blank">arXiv</a> | 
+      <a href="https://github.com/ethz-vlg/scaffold3d" target="_blank">Code</a>
     </p>
   </div>
 </div>
