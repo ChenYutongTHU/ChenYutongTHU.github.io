@@ -93,7 +93,7 @@ full-width: true
 
 <div class="publication">
   <div class="left-column">
-    <img src="https://raw.githubusercontent.com/ChenYutongTHU/ChenYutongTHU.github.io/master/assets/img/multicut-objmap.gif" alt="Multicut 3D object mapping" class="publication-image">
+    <img src="https://raw.githubusercontent.com/ChenYutongTHU/ChenYutongTHU.github.io/master/assets/img/multicut-objmap-v2.gif" alt="Multicut 3D object mapping" class="publication-image">
   </div>
   <div class="right-column">
     <h2><strong>Learning Affinities, Optimizing Identities: Minimum Cost Multicut for 3D Object Mapping</strong></h2>
