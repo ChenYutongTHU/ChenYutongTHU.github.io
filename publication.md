@@ -100,7 +100,7 @@ full-width: true
     <p><span class="yutongasauthor">Yutong Chen</span>, Shaoxuan Yuan, Nikolai Kalischek, Sergey Prokudin, and Siyu Tang.</p>
     <p>Preprint 2026.</p>
     <p>
-      <a href="https://chenyutongthu.github.io/research/multicut-objmap/" target="_blank">Project page</a> | 
+      <a href="https://multicut-3dobjmap.github.io/" target="_blank">Project page</a> | 
       <a href="https://github.com/ChenYutongTHU/3D-Object-Mapping-via-Minimum-Cost-Multicut" target="_blank">Code</a>
     </p>
   </div>
