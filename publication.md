@@ -101,6 +101,7 @@ full-width: true
     <p>Preprint 2026.</p>
     <p>
       <a href="https://multicut-3dobjmap.github.io/" target="_blank">Project page</a> | 
+      <a href="https://drive.google.com/file/d/1BZS4Chbnw43_mZ1ZTMsbEWVOaBxq3drE/view?usp=sharing" target="_blank">Paper</a> | 
       <a href="https://github.com/ChenYutongTHU/3D-Object-Mapping-via-Minimum-Cost-Multicut" target="_blank">Code</a>
     </p>
   </div>
